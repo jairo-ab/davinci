@@ -1,0 +1,17 @@
+ro.product.brand=xiaomi
+ro.product.name=davinci
+ro.product.device=davinci
+ro.product.mod_device=davinci_global
+ro.build.product=davinci
+
+sys.usb.controller=a600000.dwc3
+sys.usb.rndis.func.name=rndis_bam
+sys.usb.rmnet.func.name=rmnet_bam
+persist.sys.isUsbOtgEnabled=true
+vendor.gatekeeper.disable_spu=true
+fbe.data.wrappedkey=true
+ro.crypto.volume.filenames_mode=aes-256-cts
+ro.crypto.allow_encrypt_override=true
+
+# FUSE passthrough
+persist.sys.fuse.passthrough.enable=true
